@@ -22,3 +22,7 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+SELECT STRFTIME('%Y', c14) AS year, COUNT(*) AS cant
+FROM tbl1
+GROUP BY year
+HAVING year = '2018';

@@ -25,3 +25,6 @@
 --
 --  Escriba su consulta debajo de esta línea.
 --
+SELECT STRFTIME('%Y', c23) AS year, AVG(c21)
+FROM tbl2
+GROUP BY year;
